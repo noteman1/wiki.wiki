@@ -19,3 +19,8 @@ npm i eslint-plugin-testing-library eslint-plugin-jest-dom -D
   ]
 }
 ```
+
+# Mock Service Worker
+```bash
+npm i msw
+```
