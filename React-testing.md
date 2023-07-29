@@ -1,0 +1,1 @@
+npm i eslint-plugin-testing-library eslint-plugin-jest-dom
