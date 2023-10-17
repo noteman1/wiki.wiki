@@ -47,4 +47,12 @@ $ rustup self uninstall
 
 [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
 
+## WebAssembly
 
+```bash
+$ cargo install wasm-pack
+$ wasm-pack --version
+$ wasm-pack new hello
+$ cd hello
+$ wasm-pack build --target web
+```
