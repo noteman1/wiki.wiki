@@ -1,6 +1,6 @@
 # Rust
 
-## languange
+## Web site
 
 [Rust lang](https://www.rust-lang.org/)
 
