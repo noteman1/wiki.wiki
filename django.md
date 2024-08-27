@@ -20,6 +20,24 @@ $ python manage.py runserver
 $ pip install django-cors-headers
 ```
 
+```python
+INSTALLED_APPS = [
+    ...,
+    "corsheaders",
+    ...,
+]
+
+MIDDLEWARE = [
+    ...,
+    "corsheaders.middleware.CorsMiddleware",
+    "django.middleware.common.CommonMiddleware",
+    ...,
+]
+
+CORS_ORIGIN_ALLOW_ALL = True
+CORS_ALLOW_CREDENTIALS = True
+```
+
 ## setup to use token
 
 settings.py
