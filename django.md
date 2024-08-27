@@ -14,6 +14,12 @@ $ python manage.py migrate
 $ python manage.py runserver
 ```
 
+## CORS
+
+```sh
+$ pip install django-cors-headers
+```
+
 ## setup to use token
 
 settings.py
