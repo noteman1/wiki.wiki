@@ -20,12 +20,14 @@ $ mkdir apps
 $ cd apps
 $ pnpx create-next-app@latest
 $ cd ..
-$ pnpm add turbo -D -w
+```
+
+## add workspace
+
+```sh
 $ mkdir packages
-$ pnpm exec turbo gen workspace --name my-utils
-  (packages
-  (packages/my-utils)
-  (default dependencies)
+$ mkdir packages/my-utils
+$ cd packages/my-utils
 $ pnpm --filter my-utils add typescript -D
 $ pnpm --filter my-utils exec tsc --init
 ```
@@ -73,6 +75,22 @@ $ pnpm --filter my-app dev
 
 # using turbo
 
+## Set up a new Turborepo monorepo projectcreate-turbo:
+
+```sh
+$ npx create-turbo@latest
+```
+
+## Manualy set up Turborepo monorepo project
+
+```sh
+$ pnpm add turbo -D -w
+$ pnpm exec turbo gen workspace --name my-utils
+  (select packages)
+  (name packages/my-utils)
+  (default dependencies)
+```
+
 turbo.json
 ```json
 {
@@ -110,8 +128,11 @@ turbo.json
 }
 ```
 
-apps/my-app/turbo.json. 
+apps/my-app/turbo.json.  
+
 packages/my-utils/turbo.json. 
+
+## command
 
 ```sh
 $ pnpm exec turbo build --filter=my-utils
