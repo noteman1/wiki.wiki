@@ -1,3 +1,4 @@
+```sh
 git checkout -b feature main        # main에서 feature 브랜치 생성
 # 코드 변경 및 기능 개발
 git add .                           # 변경사항 스테이징
@@ -13,3 +14,4 @@ git add .                           # 해결된 충돌 스테이징
 git rebase --continue               # rebase 계속
 # 필요시 위의 충돌 해결 과정 반복
 git push --force-with-lease origin feature  # 원격에 push
+```
