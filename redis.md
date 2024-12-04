@@ -20,6 +20,7 @@ $ brew services start redis
 
 ```sh
 $ brew services stop redis
+``
 
 # connect to redis
 ```sh
