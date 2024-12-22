@@ -25,6 +25,7 @@
 
 최소 3개
 AWS t2 micro * 3
+최소 1G memory 이상 필요
 
 ## zookeeper
 ```sh
