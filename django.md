@@ -1,1 +1,2 @@
-[django & django restframework](django-&-django-rest-framework)
+- [django & django restframework](django-&-django-rest-framework)
+- [django project](django-project)
