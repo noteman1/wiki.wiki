@@ -2,8 +2,9 @@
 
 기록하여 살아남자
 
-### TODO
+### Keyword
 
 [nestjs](nest.js)  
 [React](React)  
-[자바](자바)  
+[자바](자바) 
+[django](django) 
